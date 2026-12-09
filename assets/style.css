@@ -66,7 +66,7 @@ header {
   background: #303339;
   color: #fff;
   display: flex;
-  align-items: flex-end;
+  align-items: center;
   justify-content: center;
   min-height: clamp(20rem, 31vw, 30rem);
   border-bottom: 1px solid var(--line);
